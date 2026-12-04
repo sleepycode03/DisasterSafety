@@ -8,7 +8,7 @@
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-5.2-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 
 
-<sub>최초 개발: 2023.06.21</sub>
+<p><strong>📅 최초 개발: <code>2023.06.21</code></strong></p>
 
 </div>
 
